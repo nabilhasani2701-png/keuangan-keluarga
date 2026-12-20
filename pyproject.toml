@@ -1,0 +1,15 @@
+[project]
+name = "keuangan-keluarga"
+version = "1.1.0"
+description = "Aplikasi pencatat dan penghitung keuangan keluarga"
+requires-python = ">=3.9"
+dependencies = ["flet==0.28.3"]
+
+[tool.flet]
+org = "id.keluarga"
+product = "Keuangan Keluarga"
+company = "Keluarga"
+copyright = "Copyright (C) 2026"
+
+[tool.flet.app]
+path = "src"
