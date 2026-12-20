@@ -1,0 +1,46 @@
+{
+  "versi": 1,
+  "dompet": [
+    {
+      "id": "38d38792ec",
+      "nama": "Tunai",
+      "saldo_awal": 0
+    }
+  ],
+  "anggota": [
+    "Ayah",
+    "Ibu"
+  ],
+  "kategori_keluar": [
+    "Makanan & Belanja",
+    "Transportasi",
+    "Listrik, Air & Internet",
+    "Pulsa & Data",
+    "Cicilan & Hutang",
+    "Pendidikan",
+    "Kesehatan",
+    "Pakaian",
+    "Hiburan",
+    "Rumah Tangga",
+    "Zakat & Sedekah",
+    "Tabungan",
+    "Asuransi",
+    "Lain-lain"
+  ],
+  "kategori_masuk": [
+    "Gaji",
+    "Usaha",
+    "Bonus",
+    "Hadiah",
+    "Pelunasan Piutang",
+    "Lain-lain"
+  ],
+  "transaksi": [],
+  "anggaran": {},
+  "tabungan": [],
+  "utang": [],
+  "pengaturan": {
+    "gelap": false,
+    "pin": ""
+  }
+}
